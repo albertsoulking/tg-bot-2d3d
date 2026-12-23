@@ -8,6 +8,6 @@ export default async function (message, ctx) {
   // Echo the text back — replace with your own logic.
   await api.sendMessage({
     chat_id: message.chat.id,
-    text: `You said: ${message.text ?? '(no text)'}`,
+    text: `${message.text ?? '(no text)'} GG`,
   });
 }
